@@ -1,7 +1,6 @@
 # prompt-registry
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-prompt-registry)](https://pypi.org/project/trysac-prompt-registry/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-prompt-registry)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u005-prompt-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u005-prompt-registry/actions/workflows/ci.yml)
 
 Versioned prompt files with typed variables, strict non-recursive rendering, unified diffs between versions and normalized sha256 hashes for traceability.
@@ -12,10 +11,12 @@ Prompts edited inline drift silently, so nobody knows which version produced an 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-prompt-registry
+pip install "git+https://github.com/Trysac/u005-prompt-registry"
 # or
-uv add trysac-prompt-registry
+uv add "git+https://github.com/Trysac/u005-prompt-registry"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
